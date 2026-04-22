@@ -1,0 +1,355 @@
+{
+  "floor_plan": {
+    "unit": "meters",
+    "scale_note": "Estimated from image proportions",
+    "total_width": 16.5,
+    "total_depth": 12.0,
+    "wall_height": 3.0
+  },
+  "walls": [
+    {
+      "id": "W1",
+      "start": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 3.0,
+        "y": 0.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W2",
+      "start": {
+        "x": 3.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 3.0,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W3",
+      "start": {
+        "x": 3.0,
+        "y": 3.6
+      },
+      "end": {
+        "x": 6.3,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W4",
+      "start": {
+        "x": 6.3,
+        "y": 3.6
+      },
+      "end": {
+        "x": 6.3,
+        "y": 6.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W5",
+      "start": {
+        "x": 6.3,
+        "y": 6.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 6.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W6",
+      "start": {
+        "x": 9.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W7",
+      "start": {
+        "x": 9.0,
+        "y": 3.6
+      },
+      "end": {
+        "x": 12.0,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W8",
+      "start": {
+        "x": 12.0,
+        "y": 3.6
+      },
+      "end": {
+        "x": 12.0,
+        "y": 9.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W9",
+      "start": {
+        "x": 12.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 9.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W10",
+      "start": {
+        "x": 9.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 9.0,
+        "y": 10.5
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W11",
+      "start": {
+        "x": 9.0,
+        "y": 10.5
+      },
+      "end": {
+        "x": 6.0,
+        "y": 10.5
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W12",
+      "start": {
+        "x": 6.0,
+        "y": 10.5
+      },
+      "end": {
+        "x": 6.0,
+        "y": 9.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W13",
+      "start": {
+        "x": 6.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 3.0,
+        "y": 9.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W14",
+      "start": {
+        "x": 3.0,
+        "y": 9.0
+      },
+      "end": {
+        "x": 3.0,
+        "y": 6.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W15",
+      "start": {
+        "x": 3.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 6.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W16",
+      "start": {
+        "x": 0.0,
+        "y": 6.0
+      },
+      "end": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W17",
+      "start": {
+        "x": 0.0,
+        "y": 3.0
+      },
+      "end": {
+        "x": 3.0,
+        "y": 3.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W18",
+      "start": {
+        "x": 6.3,
+        "y": 0.0
+      },
+      "end": {
+        "x": 6.3,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W19",
+      "start": {
+        "x": 12.0,
+        "y": 0.0
+      },
+      "end": {
+        "x": 12.0,
+        "y": 3.6
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    },
+    {
+      "id": "W20",
+      "start": {
+        "x": 0.9,
+        "y": 6.0
+      },
+      "end": {
+        "x": 0.9,
+        "y": 9.0
+      },
+      "thickness": 0.2,
+      "height": 3.0
+    }
+  ],
+  "doors": [
+    {
+      "id": "D1",
+      "wall_id": "W1",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    },
+    {
+      "id": "D2",
+      "wall_id": "W5",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    },
+    {
+      "id": "D3",
+      "wall_id": "W8",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    },
+    {
+      "id": "D4",
+      "wall_id": "W10",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    },
+    {
+      "id": "D5",
+      "wall_id": "W15",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    },
+    {
+      "id": "D6",
+      "wall_id": "W20",
+      "position_along_wall": 1.5,
+      "width": 0.9,
+      "height": 2.1,
+      "sill_height": 0.0
+    }
+  ],
+  "windows": [
+    {
+      "id": "WN1",
+      "wall_id": "W7",
+      "position_along_wall": 1.5,
+      "width": 1.2,
+      "height": 1.5,
+      "sill_height": 0.9
+    },
+    {
+      "id": "WN2",
+      "wall_id": "W7",
+      "position_along_wall": 3.0,
+      "width": 1.2,
+      "height": 1.5,
+      "sill_height": 0.9
+    },
+    {
+      "id": "WN3",
+      "wall_id": "W19",
+      "position_along_wall": 1.5,
+      "width": 1.2,
+      "height": 1.5,
+      "sill_height": 0.9
+    },
+    {
+      "id": "WN4",
+      "wall_id": "W18",
+      "position_along_wall": 1.5,
+      "width": 1.2,
+      "height": 1.5,
+      "sill_height": 0.9
+    }
+  ]
+}

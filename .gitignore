@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment — never commit API keys
+.env
+*.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Generated output files
+output/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.cursor/
+*.suo
+*.user
+
+# Large binaries
+*.blend1

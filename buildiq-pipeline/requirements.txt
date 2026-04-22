@@ -1,0 +1,17 @@
+# BuildIQ 3D Pipeline — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Web server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9      # Required for file uploads in FastAPI
+
+# AI vision (free tier — get key at https://aistudio.google.com/apikey)
+google-generativeai>=0.7.0
+Pillow>=10.0.0               # Image loading for Gemini
+
+# Pipeline orchestration (open source, free)
+langgraph>=0.2.0
+
+# Utilities
+python-dotenv>=1.0.0         # Load .env file

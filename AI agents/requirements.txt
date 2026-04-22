@@ -1,0 +1,17 @@
+# BuildIQ AI Agents — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Vision AI (free tier) ─────────────────────────────────────────────────────
+groq>=0.12.0                 # Groq API — free tier, Llama 4 vision model
+Pillow>=10.0.0               # Image loading
+
+# ── LangGraph (agent framework) ───────────────────────────────────────────────
+langgraph>=0.2.0             # Agent graph orchestration
+
+# ── FastAPI server ─────────────────────────────────────────────────────────────
+fastapi>=0.111.0             # Web framework
+uvicorn[standard]>=0.29.0    # ASGI server (runs FastAPI)
+python-multipart>=0.0.9      # Required for file uploads in FastAPI
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0         # Read GROQ_API_KEY from .env file
